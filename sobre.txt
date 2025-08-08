@@ -1,0 +1,21 @@
+Iniciar package.json: npm init -y
+Iniciar projeto React: npm install react react-dom (para web)
+
+Biblioteca necessaria para o curso (Babel):
+> npm install webpack webpack-cli webpack-dev-server babel-loader
+
+> npm i @babel/core @babel/preset-env @babel/preset-react
+(env - possibilita rodar (javascript) em dispositivos mais antigos);
+(react - javascript para javascript (html));
+
+Criar arquivo:
+    .babelrc
+    webpack.config.js
+
+
+Para iniciar:
+"scripts": {
+    "start": "webpack server --mode development",
+    "build": "webpack --mode production"
+},
+npm run start
